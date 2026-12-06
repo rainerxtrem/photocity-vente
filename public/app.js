@@ -91,3 +91,7 @@ f.addEventListener('submit',async e=>{
   }catch{st.textContent='Une erreur est survenue. Réessayez dans un instant.';st.classList.add('err')}
 });
 })();
+
+;(function(){var m=document.getElementById('mbar'),c=document.getElementById('contact');if(!m)return;
+function u(){var y=window.scrollY>520,end=c&&c.getBoundingClientRect().top<innerHeight*.8;m.classList.toggle('show',y&&!end)}
+addEventListener('scroll',u,{passive:true});u()})();
