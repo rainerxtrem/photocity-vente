@@ -1,0 +1,1 @@
+{"name":"photocity-vente","version":"1.0.0","private":true,"description":"Site de vente de Photocity","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}

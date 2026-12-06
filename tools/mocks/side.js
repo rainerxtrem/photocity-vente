@@ -1,0 +1,2 @@
+function side(on){const it=[['Tableau de bord'],['Événements'],['Galeries'],['Clients'],['Demandes & devis'],['Réservations'],['Facturation'],['Mailing'],['Réglages']];
+document.write(`<div class="side"><div class="logo" style="margin:0 8px 18px">${LOGO}Photocity</div>${it.map(([n])=>`<a class="${n===on?'on':''}"><span style="width:6px;height:6px;border-radius:2px;background:${n===on?'#b8862b':'#cfcabd'}"></span>${n}</a>`).join('')}<small>COMPTE</small><a>Aide</a></div>`)}

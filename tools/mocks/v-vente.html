@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><script src="shared.js"></script><script src="side.js"></script><style>nav{display:flex;justify-content:space-between;padding:20px 56px;border-bottom:1px solid var(--line)}h1{font-family:Lora,serif;font-size:40px;font-weight:500}.head{padding:30px 56px 16px;display:flex;justify-content:space-between;align-items:flex-end}
+.s{background:var(--panel);border:1px solid var(--ac);border-radius:8px;padding:11px 16px;width:300px;font-size:15px;height:44px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:10px 56px}.grid .ph{aspect-ratio:3/2;border-radius:4px;opacity:0;transform:scale(.94);transition:.5s}.grid .ph.in{opacity:1;transform:none}.grid .ph.sel{outline:3px solid var(--ac);outline-offset:-3px}
+.cart{position:absolute;right:56px;bottom:30px;background:var(--ac);color:#111;border-radius:12px;padding:14px 20px;font-weight:700;opacity:0;transition:.4s}.cart.in{opacity:1}
+.ov{position:absolute;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:.4s}.ov.in{opacity:1}.ov .card{padding:40px 56px;text-align:center;width:520px}.chk{width:64px;height:64px;border-radius:50%;background:#16301f;color:#7fd69c;font-size:34px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}</style></head><body class="dark">
+<nav><div class="logo" id="lg"></div><span class="mu">Événements › Trail des Collines 2026</span><span class="btn ghost">Mon panier</span></nav><script>lg.innerHTML=LOGO+'Élise Marchand'</script>
+<div class="head"><div><div class="mu" style="letter-spacing:.18em;font-size:11px">14 SEPTEMBRE 2026 · 1 248 PHOTOS</div><h1>Trail des Collines</h1></div><div style="display:flex;gap:10px"><div class="s">Dossard n° <b id="t"></b><span id="cur">|</span></div><span class="btn" id="go">Rechercher</span></div></div>
+<div class="grid" id="g"></div><div class="cart" id="c">3 photos · 24,00 € — Payer par carte →</div>
+<div class="ov" id="o"><div class="card"><div class="chk">✓</div><h1 style="font-size:30px">Paiement réussi</h1><p class="mu" style="margin:12px 0 22px">Vos 3 photos haute définition sont prêtes.<br>Un e-mail de livraison vient de partir.</p><span class="btn">Télécharger mes photos</span></div></div>
+<script>
+const g=document.getElementById('g');for(let i=0;i<8;i++)g.insertAdjacentHTML('beforeend','<div class="ph" data-photo="'+(i+60)+'" data-bib="'+(i<8?'245':'')+'"></div>');
+document.addEventListener('DOMContentLoaded',()=>{
+ const ph=[...g.children];
+ '245'.split('').forEach((ch,i)=>setTimeout(()=>t.textContent+=ch,800+i*350));
+ setTimeout(()=>go.style.filter='brightness(1.25)',2100);
+ ph.forEach((e,i)=>setTimeout(()=>e.classList.add('in'),2500+i*130));
+ [1,4,6].forEach((k,i)=>setTimeout(()=>ph[k].classList.add('sel'),4400+i*600));
+ setTimeout(()=>c.classList.add('in'),5200);
+ setTimeout(()=>o.classList.add('in'),7600);
+});
+</script></body></html>

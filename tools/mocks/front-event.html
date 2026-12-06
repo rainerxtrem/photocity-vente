@@ -1,0 +1,16 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><script src="shared.js"></script><script src="side.js"></script><style>
+nav{display:flex;justify-content:space-between;padding:20px 56px;border-bottom:1px solid var(--line)}
+.head{padding:30px 56px 16px;display:flex;justify-content:space-between;align-items:flex-end}
+h1{font-family:Lora,serif;font-size:40px;font-weight:500}
+.search{display:flex;gap:10px}.search div{background:var(--panel);border:1px solid var(--ac);border-radius:8px;padding:11px 16px;width:300px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:10px 56px}.grid .ph{aspect-ratio:3/2;border-radius:4px}
+.wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;opacity:.55;font-size:13px;letter-spacing:.3em;transform:rotate(-14deg);pointer-events:none}
+.sel{outline:3px solid var(--ac);outline-offset:-3px}
+.cart{position:absolute;right:56px;bottom:30px;background:var(--ac);color:#111;border-radius:12px;padding:14px 20px;font-weight:700;box-shadow:0 10px 40px #0008}
+</style></head><body class="dark">
+<nav><div class="logo" id="lg"></div><span class="mu">Événements › Trail des Collines 2026</span><span class="btn ghost">Mon panier (3)</span></nav><script>lg.innerHTML=LOGO+'Élise Marchand'</script>
+<div class="head"><div><div class="mu" style="letter-spacing:.18em;font-size:11px">14 SEPTEMBRE 2026 · SAINT-SAUVEUR · 1 248 PHOTOS</div><h1>Trail des Collines</h1></div>
+<div class="search"><div>Dossard n° <b>245</b></div><span class="btn">Rechercher</span></div></div>
+<div class="grid" id="g"></div>
+<script>const g=document.getElementById('g');for(let i=0;i<15;i++){const s=(i%3===1?[10,11,12,13,14][i%5]:i+20);g.insertAdjacentHTML('beforeend','<div class="ph '+([2,5,8].includes(i)?'sel':'')+'" data-photo="'+(i+7)+'" data-bib="245"><div class="wm">PHOTOCITY · APERÇU</div></div>')}</script>
+<div class="cart">3 photos · 24,00 € — Payer par carte →</div></body></html>

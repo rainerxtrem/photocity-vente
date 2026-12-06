@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><script src="shared.js"></script><script src="side.js"></script><style>.cols{display:grid;grid-template-columns:1fr 300px;gap:14px}.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:16px;position:relative}.pg .ph{aspect-ratio:3/2;border-radius:6px;transition:all .7s}
+.lbl{position:absolute;left:6px;bottom:6px;background:#111c;color:#fff;border-radius:5px;padding:2px 8px;font-size:12px;font-weight:700;opacity:0;transform:translateY(6px);transition:.3s}.on .lbl{opacity:1;transform:none}
+.scan{position:absolute;left:0;right:0;top:0;height:3px;background:#b8862b;box-shadow:0 0 24px 6px #b8862b88;opacity:0}
+.fold{padding:14px 16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;transition:.3s}.fold.hit{background:#f8f2e2}.bar{height:10px;background:#ece8dc;border-radius:9px;overflow:hidden;margin:10px 0 4px}.bar i{display:block;height:100%;width:0;background:#b8862b;transition:width 5s linear}
+.gone{opacity:.0;transform:translateX(200px) scale(.4)}</style></head><body class="light">
+<script>side('Événements')</script><div class="main"><div class="top"><h1>Import · Trail des Collines</h1><span class="btn" id="st">Analyse en cours…</span></div>
+<div class="card" style="padding:18px;margin-bottom:14px"><b>Tri automatique des dossards</b> <span class="mu" id="cnt">0 / 12 photos</span><div class="bar"><i id="bar"></i></div></div>
+<div class="cols"><div class="card"><div class="pg" id="p"><div class="scan" id="sc"></div></div></div>
+<div class="card" style="overflow:hidden;height:max-content"><h3 style="padding:14px 16px;font-size:14px">Dossards</h3><div class="fold" id="f245"><span>#245</span><b>0</b></div><div class="fold" id="f112"><span>#112</span><b>0</b></div><div class="fold" id="f087"><span>#087</span><b>0</b></div><div class="fold" id="f301"><span>#301</span><b>0</b></div></div></div></div>
+<script>
+const B=['245','112','245','087','301','112','245','087','112','301','245','112'],p=document.getElementById('p'),cnt={};
+B.forEach((b,i)=>p.insertAdjacentHTML('beforeend','<div class="ph" data-photo="'+(i+40)+'" data-bib="'+b+'"><span class="lbl">#'+b+' · '+(90+i%9)+' %</span></div>'));
+const ph=[...p.querySelectorAll('.ph')];
+document.addEventListener('DOMContentLoaded',()=>{
+ setTimeout(()=>{bar.style.width='100%';const s=sc;s.style.opacity=1;s.animate([{top:'0'},{top:'100%'}],{duration:5000,fill:'forwards'})},600);
+ ph.forEach((e,i)=>setTimeout(()=>{e.classList.add('on');cnt_.textContent=(i+1)+' / 12 photos'},900+i*420));
+ setTimeout(()=>{sc.style.opacity=0;st.textContent='Tri terminé ✓'},6200);
+ ph.forEach((e,i)=>setTimeout(()=>{e.classList.add('gone');const f=document.getElementById('f'+B[i]);f.classList.add('hit');const n=f.querySelector('b');n.textContent=+n.textContent+1;setTimeout(()=>f.classList.remove('hit'),300)},6600+i*180));
+});
+const cnt_=document.getElementById('cnt');
+</script></body></html>

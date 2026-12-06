@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;font-size:14px}
+.dark{--bg:#0d0d0e;--panel:#161617;--line:#2b2b2d;--tx:#efe9df;--mu:#9a948a;--ac:#d6a64f;background:var(--bg);color:var(--tx)}
+.light{--bg:#f5f4f0;--panel:#fff;--line:#e7e4dc;--tx:#1b1b1a;--mu:#7a766d;--ac:#b8862b;background:var(--bg);color:var(--tx)}
+.serif{font-family:Lora,Georgia,serif}
+.ph{overflow:hidden;position:relative;background:#222}.ph svg{width:100%;height:100%;display:block}
+.logo{display:inline-flex;align-items:center;gap:8px;font-family:Lora,serif;font-weight:600;font-size:20px}.logo svg{font-size:26px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:8px;font-weight:600;font-size:13px;background:var(--ac);color:#111;border:0}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.tag{display:inline-block;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600}
+.ok{background:#dcf3e4;color:#17663a}.warn{background:#fdf0d2;color:#8a5a00}.bad{background:#fbe0dd;color:#9b2c20}.info{background:#e1ebfb;color:#25508f}
+.dark .ok{background:#16301f;color:#7fd69c}.dark .warn{background:#3a2c0e;color:#e9b84f}
+.mu{color:var(--mu)}
+.side{position:absolute;left:0;top:0;bottom:0;width:230px;background:var(--panel);border-right:1px solid var(--line);padding:22px 14px}
+.side a{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:8px;color:var(--mu);font-weight:500;margin-top:2px}
+.side a.on{background:#f1ece0;color:var(--tx)}
+.side small{display:block;margin:22px 12px 6px;font-size:10px;letter-spacing:.1em;color:var(--mu);font-weight:600}
+.main{position:absolute;left:230px;right:0;top:0;bottom:0;padding:28px 36px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.top h1{font-family:Lora,serif;font-size:28px;font-weight:600}

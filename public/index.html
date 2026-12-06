@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Photocity — Le site tout-en-un pour photographes indépendants</title>
+<meta name="description" content="Portfolio, devis, réservations, galeries privées, tri automatique des dossards, vente de photos avec Stripe, facturation et relances : Photocity gère tout votre studio photo.">
+<meta property="og:title" content="Photocity — Votre studio photo, en ligne et automatisé">
+<meta property="og:description" content="Vendez vos photos, triez-les par dossard, facturez et relancez sans y penser.">
+<meta property="og:image" content="/media/screens/front-event.webp">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Photocity"><svg viewBox="0 0 64 64" fill="none"><path d="M16 56V12" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="26" r="17" stroke="currentColor" stroke-width="7"/><circle cx="40" cy="22" r="3.4" fill="#d6a64f"/></svg><span>Photocity</span></a>
+  <nav class="links" id="menu">
+    <a href="#fonctions">Fonctionnalités</a><a href="#demo">Démo</a><a href="#ecrans">Écrans</a><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-gold" href="#contact">Demander une démo</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">POUR PHOTOGRAPHES INDÉPENDANTS</p>
+    <h1>Votre studio photo,<br><em>en ligne et automatisé.</em></h1>
+    <p class="lead">Un seul outil pour votre portfolio, vos devis, vos galeries privées, la vente de photos et la facturation. Vos photos de course sont triées par dossard toutes seules, vos clients paient par carte, vos relances partent sans vous.</p>
+    <div class="cta-row"><a class="btn btn-gold btn-lg" href="#contact">Demander une démo</a><a class="btn btn-ghost btn-lg" href="#demo">▶ Voir en vidéo</a></div>
+    <ul class="ticks"><li>Sans compétence technique</li><li>Paiement Stripe intégré</li><li>Vos photos, vos clients, vos données</li></ul>
+  </div>
+  <div class="hero-media">
+    <div class="window"><div class="window-bar"><i></i><i></i><i></i><span>photocity.fr/g/k9X2-mQ7a</span></div>
+      <video autoplay muted loop playsinline preload="metadata" poster="/media/video/demo-vente.jpg"><source src="/media/video/demo-vente.mp4" type="video/mp4"></video></div>
+  </div>
+</section>
+
+<section class="strip">
+  <div><b>1 outil</b><span>au lieu de 6 abonnements</span></div>
+  <div><b>0 tri manuel</b><span>les dossards sont lus pour vous</span></div>
+  <div><b>3 types de liens</b><span>par dossard, par personne, accès complet</span></div>
+  <div><b>J+7 · J+15 · J+30</b><span>relances de factures automatiques</span></div>
+</section>
+
+<section class="section" id="probleme">
+  <div class="split">
+    <div><p class="eyebrow">LE CONSTAT</p><h2>Photographe le jour,<br>secrétaire la nuit.</h2></div>
+    <div class="prose">
+      <p>Trier mille photos de course à la main. Envoyer des liens de téléchargement un par un. Courir après une facture impayée. Jongler entre un site vitrine, un tableur, une boîte mail et un lien de paiement.</p>
+      <p><strong>Photocity remet tout au même endroit</strong> : un site à votre image pour vos clients, et un espace de gestion simple pour vous. Vous gardez votre temps pour ce que vous faites de mieux : photographier.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="fonctions">
+  <p class="eyebrow">FONCTIONNALITÉS</p><h2>Tout ce qu'il faut pour vendre et livrer.</h2>
+  <div class="features">
+    <article class="feat big"><span class="ico">◐</span><h3>Un site vitrine qui vend</h3><p>Portfolio, book, tarifs, blog, avis clients et FAQ. Un design éditorial sombre qui met vos images en valeur, avec votre nom et vos couleurs.</p></article>
+    <article class="feat"><span class="ico">✎</span><h3>Demandes et devis</h3><p>Vos clients décrivent leur projet et choisissent une prestation. Vous répondez avec un devis, ils signent en ligne.</p></article>
+    <article class="feat"><span class="ico">▦</span><h3>Réservations</h3><p>Des créneaux en ligne, un agenda synchronisable et des notifications à chaque nouvelle réservation.</p></article>
+    <article class="feat big gold"><span class="ico">#</span><h3>Tri automatique par dossard</h3><p>Importez vos photos de course ou de trail : les numéros de dossard sont lus et chaque photo est classée dans le bon dossier. Les cas douteux sont isolés pour que vous les vérifiiez en un clin d'œil.</p></article>
+    <article class="feat"><span class="ico">⛓</span><h3>Liens d'accès multiples</h3><p>Un lien par coureur, par famille ou par club, ou un accès complet à l'événement. Prix et date d'expiration au choix.</p></article>
+    <article class="feat"><span class="ico">€</span><h3>Vente de photos</h3><p>Aperçus filigranés, panier, paiement par carte via Stripe et livraison immédiate en haute définition.</p></article>
+    <article class="feat"><span class="ico">▤</span><h3>Facturation et relances</h3><p>Factures, acomptes, suivi des paiements et relances automatiques par e-mail à J+7, J+15 et J+30.</p></article>
+    <article class="feat"><span class="ico">☺</span><h3>Gestion client</h3><p>Une fiche par client avec ses demandes, ses galeries, ses factures et ses échanges.</p></article>
+    <article class="feat"><span class="ico">✉</span><h3>Mailing</h3><p>Envoyez vos nouvelles et offres à vos clients qui l'ont accepté, en respectant leur consentement.</p></article>
+    <article class="feat"><span class="ico">✦</span><h3>Pour tous vos événements</h3><p>Course, mariage, anniversaire, entreprise : le type d'événement s'adapte, les dossards n'apparaissent que quand ils servent.</p></article>
+  </div>
+  <p class="note">Bientôt : reconnaissance des visages, téléchargement ZIP, QR codes et formats RAW.</p>
+</section>
+
+<section class="section dark2" id="demo">
+  <p class="eyebrow">DÉMO</p><h2>Regardez Photocity travailler.</h2>
+  <div class="tabs" role="tablist">
+    <button class="on" data-v="tri">Tri des dossards</button><button data-v="liens">Créer un lien d'accès</button><button data-v="vente">Vente à un coureur</button>
+  </div>
+  <div class="demo-frame">
+    <video id="demoVideo" controls muted loop playsinline preload="metadata" poster="/media/video/demo-tri.jpg"><source src="/media/video/demo-tri.mp4" type="video/mp4"></video>
+  </div>
+  <p class="cap" id="demoCap"><strong>Tri automatique.</strong> Les photos importées sont analysées, chaque dossard est lu et les photos rejoignent le bon dossier.</p>
+</section>
+
+<section class="section" id="ecrans">
+  <p class="eyebrow">L'APPLICATION</p><h2>Deux espaces, pensés pour être simples.</h2>
+  <p class="sub">Un site public sombre et éditorial pour vos clients. Un espace de gestion clair et épuré pour vous.</p>
+  <div class="shots">
+    <figure><button data-src="/media/screens/front-home.webp"><img loading="lazy" src="/media/screens/front-home.webp" alt="Page d'accueil du site photographe"></button><figcaption>Site public · accueil et portfolio</figcaption></figure>
+    <figure><button data-src="/media/screens/front-event.webp"><img loading="lazy" src="/media/screens/front-event.webp" alt="Galerie d'événement avec recherche par dossard"></button><figcaption>Galerie d'événement · recherche par dossard</figcaption></figure>
+    <figure><button data-src="/media/screens/checkout.webp"><img loading="lazy" src="/media/screens/checkout.webp" alt="Page de paiement"></button><figcaption>Panier et paiement sécurisé</figcaption></figure>
+    <figure><button data-src="/media/screens/bo-dashboard.webp"><img loading="lazy" src="/media/screens/bo-dashboard.webp" alt="Tableau de bord"></button><figcaption>Back office · tableau de bord</figcaption></figure>
+    <figure><button data-src="/media/screens/bo-event-tri.webp"><img loading="lazy" src="/media/screens/bo-event-tri.webp" alt="Tri automatique des dossards"></button><figcaption>Back office · tri des dossards</figcaption></figure>
+    <figure><button data-src="/media/screens/bo-links.webp"><img loading="lazy" src="/media/screens/bo-links.webp" alt="Création de liens d'accès"></button><figcaption>Back office · liens d'accès</figcaption></figure>
+    <figure class="wide"><button data-src="/media/screens/bo-invoices.webp"><img loading="lazy" src="/media/screens/bo-invoices.webp" alt="Facturation et relances"></button><figcaption>Back office · facturation et relances automatiques</figcaption></figure>
+  </div>
+</section>
+
+<section class="section" id="etapes">
+  <p class="eyebrow">EN PRATIQUE</p><h2>De l'événement au paiement, en 4 étapes.</h2>
+  <ol class="steps">
+    <li><b>1</b><h3>Créez l'événement</h3><p>Course, mariage ou shooting : donnez un nom, une date, un tarif.</p></li>
+    <li><b>2</b><h3>Importez vos photos</h3><p>Glissez vos fichiers. Le tri par dossard se lance tout seul.</p></li>
+    <li><b>3</b><h3>Partagez les liens</h3><p>Un lien par personne, par dossard ou pour tout l'événement.</p></li>
+    <li><b>4</b><h3>Encaissez</h3><p>Vos clients paient par carte et téléchargent leurs photos. Vous êtes notifié.</p></li>
+  </ol>
+</section>
+
+<section class="section dark2" id="tarifs">
+  <p class="eyebrow">TARIFS</p><h2>Un abonnement clair, sans surprise.</h2>
+  <p class="sub">Sans engagement. Les frais de paiement Stripe s'ajoutent, au tarif de Stripe.</p>
+  <div class="plans">
+    <article class="plan"><h3>Essentiel</h3><p class="for">Pour démarrer et se faire connaître</p><p class="price" data-plan="essentiel"><b>19 €</b>/mois</p>
+      <ul><li>Site vitrine et portfolio</li><li>Demandes de prestation et devis</li><li>Clients et facturation</li><li>1 événement actif</li><li>5 Go de photos</li></ul><a class="btn btn-ghost" href="#contact" data-pick="Essentiel">Choisir Essentiel</a></article>
+    <article class="plan pop"><span class="badge">Le plus choisi</span><h3>Pro</h3><p class="for">Pour vendre vos photos d'événements</p><p class="price" data-plan="pro"><b>39 €</b>/mois</p>
+      <ul><li>Tout Essentiel</li><li>Événements illimités</li><li>Tri automatique des dossards</li><li>Liens d'accès multiples</li><li>Vente de photos avec Stripe</li><li>Relances automatiques</li><li>50 Go de photos</li></ul><a class="btn btn-gold" href="#contact" data-pick="Pro">Choisir Pro</a></article>
+    <article class="plan"><h3>Studio</h3><p class="for">Pour les volumes et les équipes</p><p class="price" data-plan="studio"><b>79 €</b>/mois</p>
+      <ul><li>Tout Pro</li><li>Mailing client</li><li>Plusieurs utilisateurs</li><li>Nom de domaine personnalisé</li><li>200 Go de photos</li><li>Support prioritaire</li></ul><a class="btn btn-ghost" href="#contact" data-pick="Studio">Choisir Studio</a></article>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <p class="eyebrow">QUESTIONS FRÉQUENTES</p><h2>Vous vous demandez…</h2>
+  <div class="faq">
+    <details><summary>Faut-il des compétences techniques ?</summary><p>Non. Photocity est pensé pour les photographes indépendants et les micro-entrepreneurs : l'interface est simple, guidée, et un guide d'utilisation est fourni.</p></details>
+    <details><summary>Comment fonctionne le tri par dossard ?</summary><p>À l'import, chaque photo est analysée pour lire le numéro de dossard. Les photos sont classées par numéro. Celles dont la lecture est incertaine sont regroupées dans un dossier « À vérifier » pour que vous les corrigiez rapidement.</p></details>
+    <details><summary>Et si mon événement n'est pas sportif ?</summary><p>Aucun problème. Les types d'événement sont flexibles : mariage, anniversaire, séance en entreprise… Les dossards et les participants n'apparaissent que lorsqu'ils sont pertinents.</p></details>
+    <details><summary>Comment mes clients paient-ils ?</summary><p>Par carte bancaire, via Stripe. L'argent arrive sur votre compte Stripe. Le paiement peut aussi être envoyé par lien, par exemple pour un devis ou une facture.</p></details>
+    <details><summary>Mes clients voient-ils mes photos sans payer ?</summary><p>Ils voient des aperçus filigranés. Les fichiers en haute définition, sans filigrane, sont délivrés après paiement, sauf si vous offrez la galerie.</p></details>
+    <details><summary>La reconnaissance des visages est-elle disponible ?</summary><p>Pas encore : elle est prévue dans une prochaine version. Le tri par dossard fonctionne dès aujourd'hui.</p></details>
+    <details><summary>Puis-je tester avant de m'abonner ?</summary><p>Oui. Demandez une démonstration : nous vous présentons l'application et répondons à vos questions.</p></details>
+  </div>
+</section>
+
+<section class="section cta" id="contact">
+  <div class="cta-inner">
+    <div><p class="eyebrow">DEMANDER UNE DÉMO</p><h2>Parlons de votre activité.</h2><p class="lead">Dites-nous comment vous travaillez. Nous revenons vers vous avec une démonstration adaptée à vos événements.</p>
+      <p class="mu">Ou découvrez directement <a class="link" href="https://web-production-4ef7972a.up.railway.app" target="_blank" rel="noopener">l'application en ligne →</a></p></div>
+    <form id="lead" novalidate>
+      <label>Nom<input name="name" required autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Vous photographiez surtout…<select name="activity"><option>Courses et événements sportifs</option><option>Mariages et familles</option><option>Entreprises et portraits</option><option>Un peu de tout</option></select></label>
+      <label>Formule envisagée<select name="plan"><option>Je ne sais pas encore</option><option>Essentiel</option><option>Pro</option><option>Studio</option></select></label>
+      <label>Message (facultatif)<textarea name="message" rows="3"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-gold btn-lg" type="submit">Envoyer ma demande</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="brand"><svg viewBox="0 0 64 64" fill="none"><path d="M16 56V12" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="36" cy="26" r="17" stroke="currentColor" stroke-width="7"/><circle cx="40" cy="22" r="3.4" fill="#d6a64f"/></svg><span>Photocity</span></div>
+  <p>© 2026 Photocity · Le site tout-en-un pour photographes.</p>
+  <p><a href="/legal.html">Mentions légales</a> · <a href="/legal.html#confidentialite">Confidentialité</a> · <a href="/legal.html#cgv">CGV</a></p>
+</footer>
+
+<div class="lightbox" id="lb" hidden><button aria-label="Fermer">✕</button><img alt=""></div>
+<script src="/app.js"></script>
+</body>
+</html>
